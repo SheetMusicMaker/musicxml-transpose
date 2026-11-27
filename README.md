@@ -11,10 +11,19 @@ Many transposers only shift the notes on screen, so the result keeps the old key
 
 No dependencies and no DOM. It works on the XML text, so it runs in the browser, in edge or serverless workers, and in Node.
 
+## Try it online
+
+This library powers the transposition tools on [NotaGen](https://notagen.ai). Upload a MusicXML file and see the result in the browser:
+
+- [Music transposer](https://notagen.ai/music-transposer): any interval, any key
+- Instrument parts: [alto sax](https://notagen.ai/transpose-for-alto-sax) (E-flat), [trumpet](https://notagen.ai/transpose-for-trumpet) and [clarinet](https://notagen.ai/transpose-for-clarinet) (B-flat), [French horn](https://notagen.ai/transpose-for-french-horn) (F)
+
 ## Install
 
+The npm package is not published yet. For now, install from GitHub:
+
 ```sh
-npm install musicxml-transpose
+npm install github:SheetMusicMaker/musicxml-transpose
 ```
 
 Or copy `src/index.ts` into your project. It is a single file.
